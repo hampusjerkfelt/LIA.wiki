@@ -131,3 +131,9 @@ it('does not render access option if not provided', () => {
 * expect(...).toBeInTheDocument() checks that the text is there.
 * screen.queryByText(...) checks if text is NOT there.
 
+
+
+Query by and get by have the same functions but queryBy can return null if it cant find, getby will return a failed test if testobject is not present.
+screen.getByRole("Button", {name: /textonbutton/i}) 
+
+get by Role is like getElement you can target sepcific elemments - getByRole("heading", {name:})
