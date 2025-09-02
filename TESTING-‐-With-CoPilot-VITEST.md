@@ -66,10 +66,10 @@ describe('ServiceOrderConfirmComponent', () => {
     render(
       <ServiceOrderConfirmComponent
         workOrderInfo={{
-          property: 'Test Property',
-          space: 'Test Space',
-          unit: 'Test Unit',
-          phrase: 'Test Phrase',
+          property: '1,Test Property',
+          space: '2,Test Space',
+          unit: '3,Test Unit',
+          phrase: '4,Test Phrase',
           freeTextDescription: 'Test Description',
           name: 'Test Name',
           email: 'test@example.com',
@@ -88,7 +88,6 @@ describe('ServiceOrderConfirmComponent', () => {
     expect(screen.getByText('123456789')).toBeInTheDocument();
     expect(screen.getByText('Test Access')).toBeInTheDocument();
   });
-});
 
 ```
 
