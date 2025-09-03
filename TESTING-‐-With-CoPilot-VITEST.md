@@ -134,8 +134,15 @@ it('does not render access option if not provided', () => {
 
 ***
 
+### Random notes
 
 Query by and get by have the same functions but queryBy can return null if it cant find, getby will return a failed test if testobject is not present.
 screen.getByRole("Button", {name: /textonbutton/i}) 
 
 get by Role is like getElement you can target sepcific elemments - getByRole("heading", {name:})
+
+running vitest on just one file:
+npx vitest app/components/ServiceOrderContactDetailsComponent.test.tsx 
+obviously change to the file you want to test.
+
+
