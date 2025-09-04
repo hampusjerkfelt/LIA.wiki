@@ -23,6 +23,7 @@ Jiraticket ID i commitmessage
 
 ### Fast2: 
 Ligger på GitLab
+
 Fix or feat 
 ```
 "fix: buggs on inputfield" 
