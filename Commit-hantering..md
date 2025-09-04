@@ -9,19 +9,21 @@ När commiten har blivit godkänd av pipelines så skickar man länken till klie
 
 
 ### MinaSidor:
+Ligger på github
+
 Jiraticket ID i commitmessage
 ```
 "TEKDP2-2494-Unittests on ServiceOrderContactDetailsComponent" 
 ```
-Ligger på github
+
 
 
 ***
 
 
 ### Fast2: 
+Ligger på GitLab
 Fix or feat 
 ```
 "fix: buggs on inputfield" 
 ```
-Ligger på GitLab
