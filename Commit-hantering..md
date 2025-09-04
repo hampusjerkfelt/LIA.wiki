@@ -1,5 +1,7 @@
 Engelska i alla commitmessages!
 
+Squasha commits så att det blir en commit per merge.
+
 
 ***
 
