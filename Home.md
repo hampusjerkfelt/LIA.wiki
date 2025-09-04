@@ -1,8 +1,10 @@
 Welcome to the LIA wiki!
 
 - [[Commit Hantering]]
-- [[Page2]]
-- [[Page3]]
-- [[Page4]]
-- [[Page5]]
-- [[Page6]]
+vikitg info om hur man sköter sina commits
+
+- [[Testing]]
+guide och tips på testning
+
+- [[shortcuts]]
+kortkommandon för diverse verktyg
