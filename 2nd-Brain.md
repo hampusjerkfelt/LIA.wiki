@@ -7,6 +7,6 @@ vikitg info om hur man sköter sina commits
 
 guide och tips på testning
 
-- [[shortcuts]]
+- [[Shortcuts]]
 
 kortkommandon för diverse verktyg
