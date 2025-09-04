@@ -1,6 +1,6 @@
 Welcome to the LIA wiki!
 
-- [[Page1]]
+- [[Commit Hantering]]
 - [[Page2]]
 - [[Page3]]
 - [[Page4]]
