@@ -2,6 +2,8 @@ Engelska i alla commitmessages!
 
 Squasha commits så att det blir en commit per merge.
 
+När commiten har blivit godkänd av pipelines så skickar man länken till klientteamet på teams så att någon annan kan titta igenom innan man mergar med main. 
+
 
 ***
 
