@@ -1,4 +1,3 @@
-Welcome to the LIA wiki!
 
 - [[Commit Hantering]]
 vikitg info om hur man sköter sina commits
