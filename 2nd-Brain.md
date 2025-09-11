@@ -10,3 +10,7 @@ guide och tips på testning
 - [[Shortcuts]]
 
 kortkommandon för diverse verktyg
+
+- [[Termer]]
+
+allmänna utvecklingsbegrepp
