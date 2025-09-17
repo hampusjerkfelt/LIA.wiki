@@ -28,3 +28,19 @@ Fix or feat
 ```
 "fix: buggs on inputfield" 
 ```
+
+
+***
+
+### Starta om från scratch
+
+```
+git clean -fd
+
+git fetch origin
+
+git reset --hard/originbranch-name
+
+
+git clean -fd
+```
